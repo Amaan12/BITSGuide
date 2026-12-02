@@ -6,6 +6,7 @@
 - [Admissions Home](https://coursera.meritto.com/bachelor-of-science-computer-science-bits/dashboard)
 - [BITS Slack](https://app.slack.com/client/T042HAL0680/C07GJFVLYKS)
 - [B.Tech. CSE Curriculum - Indian Institute of Information Technology](https://www.iiits.ac.in/academics/b-tech-programme/computer-science-engineering/curriculum/) Comparison to sri's college
+- [Education Policy](https://bitspilani-digital.edu.in/education-policy)
 
 ### Studies
 - [Bachelor of Science in Computer Science | BITS Pilani | Coursera](https://www.coursera.org/degrees/bachelor-of-science-computer-science-bits/home#main)
