@@ -14,6 +14,7 @@
 - [Cohort 5 | BITS Pilani BSc CS | Linktree](https://linktr.ee/C5BScCS)
 - [BITS BSc Grade Hub | Unofficial Grade Calculator & GPA Planner](https://www.gradehub.me/)
 - [hushim.dev BITS Pilani BSc CS Electives Planner (Unofficial) | Coursera](https://bits.hushim.dev/)
+- [Grade Calculator](https://comforting-sable-783786.netlify.app/)
 
 ## Exam Check
 - [ ] Remove 2nd Monitor
